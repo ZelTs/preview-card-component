@@ -1,0 +1,111 @@
+:root {
+    --text: #FFFFFF;
+    --orange: #E28525;
+    --light-orange: #e2c2a0;
+    --light-green: #93CED4;
+    --light-blue: #32c2bf;
+    --dark-orange: #bd7730;
+    --blue: #047883;
+    --green: #025352;
+    --dark-blue: #035963;
+    --dark-green: #033b3a;
+    --bkg: #e9e9e9;
+}
+
+body {
+    background-color: var(--bkg);
+    font-family: "Oswald", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 0 0 3rem 0;
+}
+
+.card {
+    width: 55%;
+    padding: 3rem;
+}
+
+.initial__card{
+    border-radius: 10px 10px 0 0;
+}
+
+.fnal__card{
+    border-radius: 0 0 10px 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+span {
+    border-radius: 50%;
+    padding: 1.25rem;
+    margin-right: -1.25rem;
+}
+
+svg {
+    width: 48px;
+    height: 38px;
+}
+
+h1 {
+    font-size: 2.375rem;
+    margin: 1.25rem 0 1.25rem 0;
+    font-weight: 400;
+}
+
+p {
+    font-family: "Elms Sans", sans-serif;
+    margin: 0 0 2rem 0;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+a {
+    text-decoration: none;
+    padding: 0.9rem 2rem 0.9rem 2rem;
+    border-radius: 50px;
+    background-color: var(--bkg);
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 500;
+}
+
+@media (min-width: 1008px) {
+    body {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        margin: 8rem 0 0 0;
+    }
+
+    .card{
+        width: 15%;
+        height: 30rem;
+        margin: 0 0 0 0;
+    }
+
+    .initial__card{
+        border-radius: 10px 0 0 10px;
+    }
+
+    .fnal__card{
+        border-radius: 0 10px 10px 0;
+    }
+
+    h1{
+        margin: 2.5rem 0 2.5rem 0;
+    }
+
+    p{
+        margin: 0 0 3.5rem 0;
+        font-size: 1.135rem;
+    }
+}
